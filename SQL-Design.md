@@ -1,5 +1,7 @@
 
-MetaDB manages two types of tables in a database: 
+MetaDB manages these types of tables in a database: 
+* Metatab document records
+* Resources
 * Metatab terms, for storing Metatab documents
 * Datasets
 
@@ -40,13 +42,17 @@ There is a record in the datasets table for each installed resource, and their e
 
 * Document Identity
 * Full document name
-* Versionless document name ( name_nv )
-* Segmentless document name ( name_ns )
 * Resource Name
 * Url
 * Description
 * Schema Name
 * Properties ( as JSON ) 
 
-When there multiple tables 
+# Loading datasets
+
+When loading a dataset, each document name produces a different document record, not the identity. THe identities can be the same for multiple version. 
+
+If the patch number is different, then there may be  new resources. New resources are added, existing resources are ignored. 
+
+
 
