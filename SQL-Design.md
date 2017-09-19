@@ -14,10 +14,10 @@ One table per document. It's basically the Root section of the document.
 * Versionless document name ( name_nv )
 * Segmentless document name ( name_nvs )
 * Name parts:
-** Origin
-** Dataset
-** Version
-** etc. 
+  * Origin
+  * Dataset
+  * Version
+  * etc. 
 
 # Terms table
 
